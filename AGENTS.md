@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Static marketing site: no database, sign-in or server functions. Why: the user wants a fast, backend-free site.
+- Routing is TanStack Router file routes in `src/routes` (the stack's fixed router), not React Router. Why: the platform does not support another router.
+- Site-wide values (store URLs, support email, legal "last updated" date) live in `src/lib/site.ts`. Why: one place to swap placeholders for live values.
+- Light theme only; colors come from the tokens in `src/styles.css`. Why: the user ruled out dark mode.
