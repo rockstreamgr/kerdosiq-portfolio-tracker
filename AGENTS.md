@@ -32,6 +32,7 @@ use the editor.
 ## Project rules
 
 - Static marketing site: no database, sign-in or server functions. Why: the user wants a fast, backend-free site.
-- Routing is TanStack Router file routes in `src/routes` (the stack's fixed router), not React Router. Why: the platform does not support another router.
+- Build a client-only React + Vite SPA into `dist/` and deploy it statically to Vercel with the root SPA rewrite. Why: the user requires zero server runtime.
+- Routing is TanStack Router file routes in `src/routes`, not React Router. Why: this preserves the existing typed client-side routes.
 - Site-wide values (store URLs, support email, legal "last updated" date) live in `src/lib/site.ts`. Why: one place to swap placeholders for live values.
 - Light theme only; colors come from the tokens in `src/styles.css`. Why: the user ruled out dark mode.
